@@ -72,8 +72,7 @@ Alongside cybersecurity, I'm strengthening my **programming and problem-solving 
 * 💻 Solved **130+ LeetCode problems**
 * 🧠 Solved **500+ CodeChef problems**
 * 🔐 Completed **TryHackMe Pre Security Learning Path**
-* 🌍 Ranked in the **Top 20% globally on TryHackMe**
-* 🚀 TryHackMe **Level 6 — Voyager**
+* 🌍 Ranked in the **Top 8% globally on TryHackMe**
 
 ---
 
