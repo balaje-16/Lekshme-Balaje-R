@@ -55,6 +55,7 @@ Alongside cybersecurity, I'm strengthening my **programming and problem-solving 
 * CyberChef
 * Git & GitHub
 * VirtualBox
+* John the Ripper
 
 ### 🌐 Platforms
 
@@ -130,7 +131,6 @@ Areas I'm currently exploring:
 * 🕵️ Digital Forensics
 * 🧩 Reverse Engineering
 * 🌐 Network Security
-* 📦 Binary & File Analysis
 * 🐧 Linux Security
 * 🪟 Windows Security
 * ⚔️ Penetration Testing
