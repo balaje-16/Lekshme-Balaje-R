@@ -92,15 +92,12 @@ OFFENSIVE SECURITY
 ---
 
 ## GitHub Statistics
+## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=balaje-16&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=balaje-16\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=balaje-16&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=balaje-16\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" />
-\</p>
+\<p align="center">   \<img src="[https://github-stats-extended.vercel.app/api?username=balaje-16&show_icons=true&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api?username=balaje-16\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />   \<img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=balaje-16&layout=compact&theme=github_dark&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs/?username=balaje-16\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=balaje-16&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=balaje-16\&theme=github-dark-blue\&hide_border=true)" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=balaje-16&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=balaje-16\&theme=github-dark-blue\&hide_border=true)" /> \</p>
+
 
 ---
 
