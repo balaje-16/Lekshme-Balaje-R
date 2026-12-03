@@ -1,150 +1,113 @@
-# 👋 Hi, I'm R Lekshme Balaje 
+# R. Lekshme Balaje
 
-## 🔐 Aspiring Cybersecurity Professional
+### Offensive Security • Binary Exploitation • Reverse Engineering • Cryptography
 
-I'm a **Cybersecurity student** with a strong interest in **offensive security, ethical hacking, penetration testing, CTFs, and security research**.
+I'm a Computer Science and Cyber Security undergraduate focused on understanding systems at their lowest levels — from memory corruption and binary internals to cryptographic weaknesses and network security.
 
-I enjoy learning cybersecurity through hands-on practice, solving CTF challenges, exploring real-world attack techniques, and understanding how systems, networks, and applications work.
-
-Alongside cybersecurity, I'm strengthening my **programming and problem-solving skills** through Data Structures & Algorithms and competitive programming.
+I prefer understanding **why vulnerabilities exist, how they can be exploited, and how systems can be secured** rather than simply running tools and collecting outputs.
 
 ---
 
-## 🚀 About Me
+## `whoami`
 
-* 🔐 Passionate about **Cybersecurity, Ethical Hacking & Offensive Security**
-* 🚩 Actively participating in **CTF competitions**
-* 🐧 Practicing **Linux, Networking & Security Fundamentals**
-* 🌐 Learning **Web Application Security & Penetration Testing**
-* 💻 Building my programming skills with **Python, C, C++, Java & SQL**
-* 🧠 Solving **Data Structures & Algorithms** problems
-* 🛠️ Exploring cybersecurity tools through hands-on labs
-* 📚 Continuously learning and improving my security skills
+- 🎓 BE Computer Science & Cyber Security — Sri Eshwar College of Engineering
+- 🔐 Interested in offensive security, vulnerability research and exploit development
+- 🧩 Exploring Linux binary exploitation and reverse engineering
+- 🔑 Particularly interested in applied cryptography and cryptanalysis
+- 🚩 Active CTF participant — Cryptography, Pwn, Reversing and Forensics
+- 🐧 Linux-based security labs and hands-on experimentation
 
 ---
 
-## 🛠️ Tech Stack
+## Technical Arsenal
 
-### 💻 Programming
-
-* Python
-* C
-* C++
-* Java
-* SQL
-* Bash
-
-### 🔐 Cybersecurity
-
-* Linux / Kali Linux
-* Networking Fundamentals
-* Web Security
-* Ethical Hacking
-* CTFs
-* Security Automation
-* Digital Forensics — Learning
-* Reverse Engineering — Learning
-
-### 🧰 Security Tools
-
-* Wireshark
-* Nmap
-* Burp Suite
-* Binwalk
-* tshark
-* CyberChef
-* Git & GitHub
-* VirtualBox
-* John the Ripper
-
-### 🌐 Platforms
-
-* TryHackMe
-* CTF Competitions
-* LeetCode
-* CodeChef
+| Domain           | Technologies                                                   |
+| ---------------- | -------------------------------------------------------------- |
+| Programming      | C, Python, C++, Java, Bash, SQL                                |
+| Systems          | Linux, Operating Systems, Memory Management                    |
+| Binary Security  | GDB, Ghidra, radare2, objdump, ltrace                          |
+| Cryptography     | CyberChef, cryptanalysis, classical and modern crypto concepts |
+| Network Security | Wireshark, Nmap, tshark                                        |
+| Forensics        | Binwalk, ExifTool                                              |
+| Development      | Git, GitHub, MySQL, MongoDB                                    |
 
 ---
 
-## 🏆 Achievements
-
-* 🥇 **Shadow Protocol CTF — IEEE:** Team placed **14th**
-* 🚩 **boroCTF 2026:** **107th Open Division**, **152nd Overall**
-* 💻 Solved **130+ LeetCode problems**
-* 🧠 Solved **500+ CodeChef problems**
-* 🔐 Completed **TryHackMe Pre Security Learning Path**
-* 🌍 Ranked in the **Top 8% globally on TryHackMe**
-
----
-
-## 🎯 2026 Goals
-
-* 🛡️ Build a strong foundation in **Cybersecurity**
-* 🌐 Master **Web Application Security**
-* 🔎 Learn **Digital Forensics & Incident Response**
-* 🧬 Explore **Reverse Engineering & Malware Analysis**
-* 🪟 Study **Active Directory & Windows Security**
-* 🐍 Build practical **Python security automation tools**
-* 🚩 Participate in more **CTF competitions**
-* 🧪 Complete advanced cybersecurity labs
-* 🤝 Contribute to **open-source security projects**
-* 💼 Prepare for a career in **Offensive Security / Penetration Testing**
-
----
-
-## 📚 Currently Learning
+## Current Research & Learning
 
 ```text
-Cybersecurity
-├── Networking
-├── Linux
-├── Web Application Security
-├── Ethical Hacking
-├── Digital Forensics
+OFFENSIVE SECURITY
+│
+├── Binary Exploitation
+│   ├── Memory layout
+│   ├── Stack and heap
+│   ├── Buffer overflows
+│   └── Linux exploitation
+│
 ├── Reverse Engineering
-└── Security Tools
-
-Programming
-├── Python
-├── C / C++
-├── Java
-├── SQL
-└── Bash
-
-Problem Solving
-├── Data Structures
-├── Algorithms
-├── LeetCode
-└── Competitive Programming
+│   ├── Assembly fundamentals
+│   ├── ELF internals
+│   ├── Static analysis
+│   └── Dynamic analysis
+│
+├── Cryptography
+│   ├── Cryptanalysis
+│   ├── Number theory
+│   ├── RSA / ECC
+│   └── Implementation weaknesses
+│
+└── Supporting Domains
+    ├── Network Security
+    ├── Digital Forensics
+    ├── Malware Analysis
+    └── Web Application Security
 ```
 
----
-
-## 🚩 CTF & Hands-On Learning
-
-I learn cybersecurity primarily through **hands-on practice**.
-
-Areas I'm currently exploring:
-
-* 🔎 Web Exploitation
-* 🔐 Cryptography
-* 🕵️ Digital Forensics
-* 🧩 Reverse Engineering
-* 🌐 Network Security
-* 🐧 Linux Security
-* 🪟 Windows Security
-* ⚔️ Penetration Testing
+**Primary languages:** C for systems-level understanding, Python for automation and cryptographic tooling, Assembly for reverse engineering.
 
 ---
 
-## 📈 My Learning Philosophy
+## CTF & Security Achievements
 
-> **Learn → Practice → Break → Understand → Build**
+- 🥇 First Blood — Cryptography challenge, PSG CTF (Binary Breakers)
+- 🏆 14th Place — The Shadow Protocol, IEEE 24-hour CTF
+- 🏆 Top 20 — PSG CTF, Round 2
+- 🏅 67th — CyberGeek'26
+- 🏅 107th — BoroCTF
+- 🏅 155th — BroncoCTF
 
-I believe cybersecurity is best learned by getting hands-on, experimenting with systems, solving problems, and understanding **why** something works rather than simply memorizing tools or commands.
+### TryHackMe
+
+- 🌍 Top 5% globally
+- 🚀 Level 9 — Mage
+- Completed Pre Security Learning Path
 
 ---
 
-> **"Security is not a product, but a process."**
->
-> — Bruce Schneier
+## Competitive Programming
+
+- LeetCode — 220+ problems
+- CodeChef — 500+ milestone
+
+---
+
+## GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=balaje-16&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=balaje-16\&show_icons=true\&theme=github_dark\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=balaje-16&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=balaje-16\&layout=compact\&theme=github_dark\&hide_border=true)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=balaje-16&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=balaje-16\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
+
+---
+
+## Connect
+
+- GitHub: [@balaje-16](https://github.com/balaje-16)
+
+---
+
+> Understand the system. Find the weakness. Prove the impact. Learn from the failure.
